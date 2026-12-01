@@ -54,7 +54,18 @@ if {[llength $bd_file] > 0} {
 
 puts "create.tcl: project_main created at $proj_dir"
 
+if {[llength [get_ips -quiet clk_wiz_0]] == 0} {
+    create_ip -name clk_wiz -vendor xilinx.com -library ip -module_name clk_wiz_0
+    set_property -dict [list \
+        CONFIG.PRIM_IN_FREQ {125.000} \
+        CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {50.000} \
+        CONFIG.USE_RESET {false} \
+        CONFIG.USE_LOCKED {false}] [get_ips clk_wiz_0]
+    generate_target all [get_ips clk_wiz_0]
+}
+
 if {"build" in $argv} {
+
     puts "will now build"
 
     launch_runs synth_1 -jobs 24

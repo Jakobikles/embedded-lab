@@ -1,0 +1,99 @@
+{
+    "versionMajor": "0",
+    "versionMinor": "0",
+    "usesPR": "false",
+    "platformState": "pre_synth",
+    "topModuleName": "main",
+    "acceleratorBinaryFormat": "xclbin2",
+    "acceleratorBinaryContent": "bitstream",
+    "validAcceleratorBinaryContentValues": "dcp,bitstream",
+    "dcpFunctionStripped": "false",
+    "dcpEncrypted": "false",
+    "defaultOutputType": "hw_export",
+    "designIntent": {
+        "dataCenter": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "embedded": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "externalHost": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "serverManaged": {
+            "value": "false",
+            "explicit": "false"
+        }
+    },
+    "board": {
+        "name": "digilentinc.com:cora-z7-07s:1.1",
+        "vendor": "digilentinc.com",
+        "part": "xc7z007sclg400-1",
+        "boardPart": "digilentinc.com:cora-z7-07s:part0:1.1"
+    },
+    "devices": [
+        {
+            "name": "fpga0",
+            "type": "8",
+            "fpgaPart": "zynq:xc7z007s:clg400:-1",
+            "part": {
+                "name": "xc7z007sclg400-1",
+                "architecture": "zynq",
+                "device": "xc7z007s",
+                "package": "clg400",
+                "speedGrade": "-1"
+            },
+            "numSLRs": "1",
+            "core": {
+                "name": "OCL_REGION_0",
+                "type": "clc_region",
+                "numComputeUnits": "60",
+                "availableResources": {
+                    "bramCount": "50",
+                    "dspCount": "66",
+                    "lutCount": "13931",
+                    "registerCount": "27933"
+                }
+            }
+        }
+    ],
+    "files": [
+        {
+            "name": "project_main.bit",
+            "type": "FULL_BIT"
+        }
+    ],
+    "vendor": "xilinx",
+    "boardId": "cora-z7-07s",
+    "description": "Vivado generated Hardware Platform",
+    "uniqueName": "xilinx:cora-z7-07s::0.0",
+    "fpgaPart": "zynq",
+    "fpgaDevice": "xc7z007s",
+    "unifiedPlatform": "true",
+    "expandablePlatform": "false",
+    "hardware": "true",
+    "softwareEmulation": "true",
+    "hardwareEmulation": "false",
+    "hardwareEmuPlatform": "false",
+    "usesNIFD": "false",
+    "generatedName": "Vivado",
+    "generatedVersion": "2024.2.2",
+    "generatedChangeList": "6060944",
+    "generatedIpChangeList": "6050500",
+    "generatedSharedDataChangeList": "6060542",
+    "generatedTimestamp": "Wed Nov  4 17:50:28 2026",
+    "idCode": "03723093",
+    "designIDs": {
+        "designID": "1583265206"
+    },
+    "resources": [
+        {
+            "type": "REG",
+            "count": "27933"
+        }
+    ]
+}
+

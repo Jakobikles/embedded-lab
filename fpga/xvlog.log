@@ -1,0 +1,11 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/ro_trng.v" into library work
+INFO: [VRFC 10-311] analyzing module ro_trng
+INFO: [VRFC 10-311] analyzing module ro_cell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/lfsr.v" into library work
+INFO: [VRFC 10-311] analyzing module lfsr
+INFO: [VRFC 10-2263] Analyzing Verilog file "/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/rng.v" into library work
+INFO: [VRFC 10-311] analyzing module rng
+INFO: [VRFC 10-2263] Analyzing Verilog file "/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/mc_pi.v" into library work
+INFO: [VRFC 10-311] analyzing module mc_pi
+INFO: [VRFC 10-2263] Analyzing Verilog file "/local/wileyj6/CSCI497I_Base_Cora/fpga/tb2.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_trng

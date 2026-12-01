@@ -1,0 +1,3 @@
+/local/wileyj6/CSCI497I_Base_Cora/vitis/ws/cora_plat/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+/local/wileyj6/CSCI497I_Base_Cora/vitis/ws/cora_plat/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+/local/wileyj6/CSCI497I_Base_Cora/vitis/ws/cora_plat/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

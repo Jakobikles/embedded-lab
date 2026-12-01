@@ -1,0 +1,59 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Tue Dec  1 14:45:49 2026
+# Process ID         : 512
+# Current directory  : /local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.runs/synth_1
+# Command line       : vivado -log main.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source main.tcl
+# Log file           : /local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.runs/synth_1/main.vds
+# Journal file       : /local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.runs/synth_1/vivado.jou
+# Running On         : kb311-27
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700K
+# CPU Frequency      : 800.161 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 67101 MB
+# Swap memory        : 4999 MB
+# Total Virtual      : 72100 MB
+# Available Virtual  : 69046 MB
+#-----------------------------------------------------------
+source main.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.srcs/utils_1/imports/synth_1/main.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.srcs/utils_1/imports/synth_1/main.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top main -part xc7z007sclg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg400-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 555
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1984.406 ; gain = 421.797 ; free physical = 34408 ; free virtual = 64657
+---------------------------------------------------------------------------------
+ERROR: [Synth 8-36] 'run' is not declared [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v:57]
+ERROR: [Synth 8-36] 'atrials' is not declared [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v:60]
+ERROR: [Synth 8-36] 'aover' is not declared [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v:61]
+ERROR: [Synth 8-36] 'aack' is not declared [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v:62]
+INFO: [Synth 8-10285] module 'main' is ignored due to previous errors [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v:132]
+INFO: [Synth 8-9084] Verilog file '/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v' ignored due to errors
+ERROR: [Synth 8-12188] Failed to read verilog '/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/main.v'
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2056.375 ; gain = 493.766 ; free physical = 34330 ; free virtual = 64584
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+15 Infos, 0 Warnings, 0 Critical Warnings and 6 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 14:45:58 2026...

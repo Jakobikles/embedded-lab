@@ -1,0 +1,1 @@
+--timescale "1ns/1ps" -debug "typical" "tb_trng" -s "tb_snap" 

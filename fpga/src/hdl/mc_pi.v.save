@@ -1,0 +1,24 @@
+module mc_pi (
+	input wire	clk,
+	input wire	rst_n,
+	input wire [31:0] in_word,
+	input wire	in_valid,
+	output reg [31:0] trials,
+	output reg [31:0] over
+);
+
+reg [15:0] x;
+reg [15:0] y;
+reg [31:0] x_sq;
+reg [31:0] y_sq;
+
+reg [32:0] sum;
+
+always @(posedge clk) begin
+	x <= in_word[31:16];
+	y <= in_word[15:0];
+	x_sq <= x * x;
+	y_sq <= y * y;
+	sum <= {1'b0, x_sq} + {1'b0, y_sq};
+end
+

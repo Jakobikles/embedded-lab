@@ -1,6 +1,7 @@
 
 module main
   (
+   input wire clk_125,
    inout [14:0] DDR_addr,
    inout [2:0] 	DDR_ba,
    inout 	DDR_cas_n,
@@ -39,14 +40,57 @@ module main
    //assign led1_b = 0;
          
    wire clk_50MHz;
-   
+   wire clk_50;
+   reg [9:0] pwr_cnt = 10'b0;
+   reg rst_n = 1'b0;
+
+   always @(posedge clk_50) begin
+      if (pwr_cnt != 10'h3FF)
+         pwr_cnt <= pwr_cnt + 10'b1;
+      else
+         rst_n <= 1'b1;
+   end
+
    wire [255:0] regs_in;
    wire [255:0] regs_out;
    wire [2:0] rgb_sel;
-   
-   assign regs_in = regs_out;
+   wire pi_rst_n = rst_n & run; 
+   assign regs_in[31:0]    = regs_out[31:0];
+   assign regs_in[63:32]   = regs_out[63:32];   
+   assign regs_in[95:64]   = atrials;  
+   assign regs_in[127:96]  = aover;      
+   assign regs_in[159:128] = {31'd0, aack};
+   assign regs_in[255:160] = 96'd0;
+
    assign rgb_sel = regs_out[34:32];
-      
+   
+
+(* MARK_DEBUG = "TRUE" *)   wire [31:0] word, trip_cnt, trials, over;
+   wire	validity;
+
+   clk_wiz_0 clk_wiz (
+	.clk_in1 (clk_125),
+        .clk_out1 (clk_50)
+);
+(* DONT_TOUCH = "TRUE" *)
+   rng u_rng (
+	.clk (clk_50),
+	.rst_n(pi_rst_n),
+	.out_word(word),
+	.out_valid(validity),
+	.trip_cnt(trip_cnt)
+);
+(* DONT_TOUCH = "TRUE" *)
+   mc_pi u_mc_pi (
+      .clk      (clk_50),
+      .rst_n    (pi_rst_n),
+      .in_word  (word),
+      .in_valid (validity),
+      .trials   (trials),
+      .over     (over)
+);
+
+   
    duty50 duty50_inst
     (
         .clk(clk_50MHz),

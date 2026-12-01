@@ -1,0 +1,28 @@
+/ {
+	amba_pl: amba_pl {
+		ranges;
+		compatible = "simple-bus";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		firmware-name = "project_main.bit.bin";
+		clocking0: clocking0 {
+			compatible = "xlnx,fclk";
+			assigned-clocks = <&clkc 15>;
+			assigned-clock-rates = <50000000>;
+			#clock-cells = <0>;
+			clock-output-names = "fabric_clk";
+			clocks = <&clkc 15>;
+		};
+		axil_regs_0: axil_regs@40000000 {
+			xlnx,rable = <0>;
+			compatible = "xlnx,axil-regs-1.0";
+			status = "okay";
+			clock-names = "aclk";
+			xlnx,ip-name = "axil_regs";
+			xlnx,edk-iptype = "PERIPHERAL";
+			reg = <0x40000000 0x1000>;
+			clocks = <&clkc 15>;
+			xlnx,name = "axil_regs_0";
+		};
+	};
+};

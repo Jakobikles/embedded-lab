@@ -1,0 +1,246 @@
+
+*** Running vivado
+    with args -log design_main_axil_regs_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_main_axil_regs_0_0.tcl
+
+
+****** Vivado v2024.2.2 (64-bit)
+  **** SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+  **** IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+  **** SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+  **** Start of session at: Tue Dec  1 01:23:25 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_main_axil_regs_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/tools/Xilinx/Vivado/2024.2/data/ip'.
+Command: synth_design -top design_main_axil_regs_0_0 -part xc7z007sclg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z007s'
+INFO: [Device 21-403] Loading part xc7z007sclg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 626
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1961.102 ; gain = 419.828 ; free physical = 46751 ; free virtual = 57841
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_main_axil_regs_0_0' [/local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.gen/sources_1/bd/design_main/ip/design_main_axil_regs_0_0/synth/design_main_axil_regs_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axil_regs' [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/axi_regs.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'axil_regs' (0#1) [/local/wileyj6/CSCI497I_Base_Cora/fpga/src/hdl/axi_regs.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'design_main_axil_regs_0_0' (0#1) [/local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.gen/sources_1/bd/design_main/ip/design_main_axil_regs_0_0/synth/design_main_axil_regs_0_0.v:53]
+WARNING: [Synth 8-7129] Port s_axi_awaddr[1] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awaddr[0] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[1] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[0] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axil_regs is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axil_regs is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2041.070 ; gain = 499.797 ; free physical = 46585 ; free virtual = 57679
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2058.883 ; gain = 517.609 ; free physical = 46573 ; free virtual = 57667
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2058.883 ; gain = 517.609 ; free physical = 46573 ; free virtual = 57667
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2058.883 ; gain = 0.000 ; free physical = 46574 ; free virtual = 57668
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2181.652 ; gain = 0.000 ; free physical = 46477 ; free virtual = 57574
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2181.652 ; gain = 0.000 ; free physical = 46473 ; free virtual = 57570
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2181.652 ; gain = 640.379 ; free physical = 46506 ; free virtual = 57623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z007sclg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2189.656 ; gain = 648.383 ; free physical = 46506 ; free virtual = 57623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2189.656 ; gain = 648.383 ; free physical = 46506 ; free virtual = 57623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2189.656 ; gain = 648.383 ; free physical = 46499 ; free virtual = 57617
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 9     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   2 Input    8 Bit        Muxes := 40    
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 66 (col length:40)
+BRAMs: 100 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+INFO: [Synth 8-3917] design design_main_axil_regs_0_0 has port s_axi_bresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_main_axil_regs_0_0 has port s_axi_bresp[0] driven by constant 0
+INFO: [Synth 8-3917] design design_main_axil_regs_0_0 has port s_axi_rresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_main_axil_regs_0_0 has port s_axi_rresp[0] driven by constant 0
+WARNING: [Synth 8-7129] Port s_axi_awaddr[1] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awaddr[0] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[1] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_araddr[0] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module design_main_axil_regs_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module design_main_axil_regs_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2189.656 ; gain = 648.383 ; free physical = 46470 ; free virtual = 57589
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2203.656 ; gain = 662.383 ; free physical = 45698 ; free virtual = 56823
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2203.656 ; gain = 662.383 ; free physical = 45698 ; free virtual = 56823
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2213.672 ; gain = 672.398 ; free physical = 45851 ; free virtual = 56976
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     1|
+|2     |LUT2  |     1|
+|3     |LUT3  |     1|
+|4     |LUT4  |     1|
+|5     |LUT5  |    33|
+|6     |LUT6  |    64|
+|7     |MUXF7 |    32|
+|8     |FDRE  |   290|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.484 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 2383.484 ; gain = 719.441 ; free physical = 45960 ; free virtual = 57084
+Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2383.492 ; gain = 842.211 ; free physical = 45960 ; free virtual = 57084
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2383.492 ; gain = 0.000 ; free physical = 45991 ; free virtual = 57115
+INFO: [Netlist 29-17] Analyzing 32 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2383.492 ; gain = 0.000 ; free physical = 46136 ; free virtual = 57259
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 876217b
+INFO: [Common 17-83] Releasing license: Synthesis
+26 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:13 . Memory (MB): peak = 2383.492 ; gain = 1011.547 ; free physical = 46136 ; free virtual = 57259
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1595.346; main = 1405.228; forked = 203.997
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3266.941; main = 2383.484; forked = 908.270
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2407.496 ; gain = 0.000 ; free physical = 46136 ; free virtual = 57259
+INFO: [Common 17-1381] The checkpoint '/local/wileyj6/CSCI497I_Base_Cora/fpga/project_main/project_main.runs/design_main_axil_regs_0_0_synth_1/design_main_axil_regs_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_main_axil_regs_0_0_utilization_synth.rpt -pb design_main_axil_regs_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 01:23:42 2026...

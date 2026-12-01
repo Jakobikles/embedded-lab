@@ -1,0 +1,1 @@
+-debug "typical" "tb" -s "tb_sim" 

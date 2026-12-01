@@ -1,0 +1,65 @@
+#-----------------------------------------------------------
+# xsim v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:09 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Wed Nov 18 21:33:16 2026
+# Process ID         : 413
+# Current directory  : /local/wileyj6/CSCI497I_Base_Cora/fpga
+# Command line       : xsim -log sim.log -mode tcl -source {xsim.dir/tb_snap/xsim_script.tcl}
+# Log file           : /local/wileyj6/CSCI497I_Base_Cora/fpga/sim.log
+# Journal file       : /local/wileyj6/CSCI497I_Base_Cora/fpga/xsim.jou
+# Running On         : kb311-27
+# Platform           : unknown
+# Operating System   : unknown
+# Processor Detail   : Intel(R) Core(TM) i7-14700K
+# CPU Frequency      : 800.000 MHz
+# CPU Physical cores : 20
+# CPU Logical cores  : 28
+# Host memory        : 67101 MB
+# Swap memory        : 4999 MB
+# Total Virtual      : 72100 MB
+# Available Virtual  : 54088 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_snap/xsim_script.tcl
+# xsim {tb_snap} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+lfsr = 00000001
+lfsr = 00000003
+lfsr = 00000006
+lfsr = 0000000d
+lfsr = 0000001b
+lfsr = 00000036
+lfsr = 0000006d
+lfsr = 000000db
+ word 1: trng=d070abb1 lfsr=d9f8026d out=0988a9dc x=0988 y=a9dc
+ word 2: trng=55af3f62 lfsr=2fd6f8dd out=7a79c7bf x=7a79 y=c7bf
+ word 3: trng=ba61517d lfsr=d5125596 out=6f7304eb x=6f73 y=04eb
+ word 4: trng=d416afba lfsr=796335de out=ad759a64 x=ad75 y=9a64
+ word 5: trng=c1427995 lfsr=6f3cc2a7 out=ae7ebb32 x=ae7e y=bb32
+ word 6: trng=274b4bf5 lfsr=36bc66ca out=11f72d3f x=11f7 y=2d3f
+ word 7: trng=7f720baa lfsr=8b7c91fa out=f40e9a50 x=f40e y=9a50
+ word 8: trng=87758ef6 lfsr=a3edfa45 out=249874b3 x=2498 y=74b3
+ word 9: trng=3bff888d lfsr=81412352 out=babeabdf x=babe y=abdf
+ word 10: trng=366e420c lfsr=08c5974b out=3eabd547 x=3eab y=d547
+ word 11: trng=1b6afaf2 lfsr=af2ac5c0 out=b4403f32 x=b440 y=3f32
+ word 12: trng=2d917c09 lfsr=056b4db9 out=28fa31b0 x=28fa y=31b0
+ word 13: trng=6df35634 lfsr=4db8f12b out=204ba71f x=204b y=a71f
+ word 14: trng=e364ffcf lfsr=66b033c5 out=85d4cc0a x=85d4 y=cc0a
+ word 15: trng=b88f6d3e lfsr=f6f55e85 out=4e7a33bb x=4e7a y=33bb
+ word 16: trng=9a68e9c4 lfsr=72d1035d out=e8b9ea99 x=e8b9 y=ea99
+ word 17: trng=699e3fca lfsr=24e7981b out=4d79a7d1 x=4d79 y=a7d1
+ word 18: trng=30061b83 lfsr=19308864 out=293693e7 x=2936 y=93e7
+ word 19: trng=9efac32c lfsr=c38742c4 out=5d7d81e8 x=5d7d y=81e8
+ word 20: trng=356e80f3 lfsr=f74a321c out=c224b2ef x=c224 y=b2ef
+over = 3, trials = 20
+in_word = 0000_0000, result (over) = 0 (expected 0)
+in_word = FFFF_0000, result (over) = 0 (expected 0)
+in_word = 8000_8000, result (over) = 0 (expected 0)
+in_word = B504_B504, result (over) = 0 (expected 0)
+in_word = B505_B505, result (over) = 1 (expected 1)
+in_word = FFFF_FFFF, result (over) = 2 (expected 2)
+$finish called at time : 821040 ns : File "/local/wileyj6/CSCI497I_Base_Cora/fpga/tb2.sv" Line 104
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Nov 18 21:33:22 2026...
