@@ -38,7 +38,8 @@ module main
    //assign led1_r = 0;
    //assign led1_g = 0;
    //assign led1_b = 0;
-         
+   wire run,aack;
+   wire [31:0] atrials, aover;      
    wire clk_50MHz;
    wire clk_50;
    reg [9:0] pwr_cnt = 10'b0;
@@ -90,7 +91,20 @@ module main
       .over     (over)
 );
 
+   pi_cdc u_pi_cdc (
+    .aclk   (clk_50MHz),
+    .clk    (clk_50),
+    .arst_n (rstn_50MHz),
+    .arun   (regs_out[0]),
+    .areq   (regs_out[1]),
+    .trials (trials),
+    .over   (over),
+    .run    (run),
+    .atrials (atrials),
+    .aover  (aover),
+    .aack   (aack)
    
+   );
    duty50 duty50_inst
     (
         .clk(clk_50MHz),
